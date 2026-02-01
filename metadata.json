@@ -1,0 +1,5 @@
+{
+  "name": "HVAC Master Study Tool",
+  "description": "An interactive study aid for HVAC students featuring a mnemonic memory game, dynamic cartoon generation for memorization, and an interactive phase change chart.",
+  "requestFramePermissions": []
+}
